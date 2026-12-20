@@ -1,0 +1,4 @@
+Rule,Outbreak weeks caught,Onset weeks caught,False alarms,Recall,Precision
+Naive persistence,24 of 42,0 of 18,21,0.5714285714285714,0.5333333333333333
+"Gradient Boosting (tuned), f = 1.0",16 of 42,0 of 18,11,0.38095238095238093,0.5925925925925926
+"Gradient Boosting (tuned), f = 0.7",22 of 42,3 of 18,23,0.5238095238095238,0.4888888888888889

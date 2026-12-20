@@ -1,0 +1,25 @@
+{
+  "best_model": "Gradient Boosting (tuned)",
+  "alert_factor": 0.7,
+  "best_params": {
+    "Lasso (tuned)": {
+      "m__alpha": 5
+    },
+    "Random Forest (tuned)": {
+      "max_depth": 6,
+      "max_features": 0.6,
+      "min_samples_leaf": 3
+    },
+    "Gradient Boosting (tuned)": {
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "n_estimators": 300
+    },
+    "XGBoost (tuned)": {
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "n_estimators": 200
+    }
+  },
+  "horizon": 4
+}
