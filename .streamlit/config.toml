@@ -1,0 +1,21 @@
+# Visual theme for the BAM Dengue Early-Warning dashboard
+[theme]
+base = "light"
+font = "Calibri, Carlito, 'Segoe UI', sans-serif"
+headingFont = "Calibri, Carlito, 'Segoe UI', sans-serif"
+baseFontSize = 16
+primaryColor = "#2b3f94"
+backgroundColor = "#eef1f6"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#111842"
+borderColor = "#dfe3ec"
+baseRadius = "12px"
+dataframeHeaderBackgroundColor = "#eef1f6"
+chartCategoricalColors = ["#2b3f94", "#34b37e", "#f5b83d", "#111842", "#8a93b8"]
+
+[theme.sidebar]
+backgroundColor = "#111842"
+secondaryBackgroundColor = "#1c2660"
+textColor = "#ffffff"
+primaryColor = "#5fd39c"
+borderColor = "#2a3570"
